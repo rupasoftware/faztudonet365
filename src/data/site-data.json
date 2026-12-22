@@ -1,0 +1,173 @@
+{
+  "brand": {
+    "name": "FazTudoNet365",
+    "namePrefix": "FazTudoNet",
+    "nameSuffix": "365",
+    "logo": "/img/faztudonet365-logo.png",
+    "logoAlt": "Logo FazTudoNet365",
+    "instagramUrl": "https://www.instagram.com/faztudonet365/"
+  },
+  "seo": {
+    "title": "FazTudoNet365 — Serviços Digitais Sob Demanda",
+    "description": "Serviços digitais variados, acessíveis e sob demanda para facilitar suas tarefas e resolver necessidades do dia a dia.",
+    "themeColor": "#FFFFFF",
+    "locale": "pt_BR",
+    "ogImageAlt": "Logotipo FazTudoNet365"
+  },
+  "ui": {
+    "skipToContent": "Ir para o conteúdo principal",
+    "homeLinkLabel": "Ir para Início",
+    "mainNavigationLabel": "Navegação principal",
+    "mobileNavigationLabel": "Navegação principal mobile",
+    "processStepsLabel": "Etapas do processo",
+    "serviceIndicatorsLabel": "Indicadores de serviços",
+    "serviceSlideLabel": "Ir para serviço {number}: {name}",
+    "servicePricePrefix": "R$",
+    "servicePriceUnit": "/ serviço",
+    "popularBadge": "Mais popular",
+    "icons": {
+      "arrow": "arrow_forward",
+      "check": "check_circle",
+      "guarantee": "verified_user",
+      "swipe": "swipe"
+    }
+  },
+  "navigation": [
+    { "id": "inicio", "label": "Início", "icon": "home" },
+    { "id": "servicos", "label": "Serviços", "icon": "grid_view" },
+    { "id": "como-funciona", "label": "Como funciona", "icon": "checklist" },
+    { "id": "contato", "label": "Contato", "icon": "chat" }
+  ],
+  "pageTitles": {
+    "inicio": "FazTudoNet365 — Serviços Digitais Sob Demanda",
+    "servicos": "FazTudoNet365 — Serviços",
+    "como-funciona": "FazTudoNet365 — Como funciona",
+    "contato": "FazTudoNet365 — Contato"
+  },
+  "home": {
+    "title": "Precisou de uma solução digital? Conte com a gente!",
+    "description": "Serviços digitais variados, acessíveis e sob demanda para facilitar suas tarefas e resolver necessidades do dia a dia.",
+    "image": "/img/message-bubble-3d.jpg",
+    "imageAlt": "Ícone 3D de mensagem representando o atendimento direto da FazTudoNet365",
+    "requestLabel": "Solicitar serviço",
+    "servicesLabel": "Conhecer serviços",
+    "pillars": [
+      {
+        "icon": "verified",
+        "title": "Agilidade na entrega",
+        "description": "Prazo de até 24 horas quando disponível e confirmado na contratação.",
+        "linkLabel": "Ver etapas →",
+        "linkPage": "como-funciona"
+      },
+      {
+        "icon": "chat",
+        "title": "Atendimento direto",
+        "description": "Peça pelo Instagram Direct, sem formulários nem cadastro.",
+        "linkLabel": "Ir para contato →",
+        "linkPage": "contato"
+      },
+      {
+        "icon": "bolt",
+        "title": "Soluções variadas",
+        "description": "QR Codes, formulários, planilhas, PDFs, WhatsApp Business, catálogos e muito mais.",
+        "linkLabel": "Ver serviços →",
+        "linkPage": "servicos"
+      }
+    ]
+  },
+  "servicesPage": {
+    "title": "Soluções digitais para o seu dia a dia",
+    "description": "Escolha o serviço que precisa. Tem outra demanda?",
+    "customLabel": "Consulte atendimento personalizado →",
+    "howItWorksLabel": "Como funciona",
+    "swipeLabel": "Deslize para ver",
+    "services": [
+      {
+        "name": "QR Codes",
+        "price": 19,
+        "features": ["Links, cardápios e redes sociais.", "Arquivos em alta resolução.", "Prontos para compartilhar e imprimir."]
+      },
+      {
+        "name": "Google Forms",
+        "price": 35,
+        "features": ["Pesquisas e formulários de cadastro.", "Perguntas e respostas organizadas.", "Integração com planilhas."]
+      },
+      {
+        "name": "Organização de arquivos digitais",
+        "price": 49,
+        "balanceTitle": true,
+        "features": ["Organização de pastas e documentos.", "Padronização de nomes.", "Estrutura no PC ou na nuvem."]
+      },
+      {
+        "name": "WhatsApp Business",
+        "price": 59,
+        "popular": true,
+        "features": ["Configuração do perfil comercial.", "Catálogo de produtos e serviços.", "Mensagens rápidas e saudação."]
+      },
+      {
+        "name": "Cadastro de produtos",
+        "price": 45,
+        "features": ["Cadastro de produtos e serviços.", "Títulos, preços e categorias.", "Padronização de descrições."]
+      },
+      {
+        "name": "Planilhas simples",
+        "price": 39,
+        "features": ["Controles financeiros e comerciais.", "Fórmulas e cálculos automáticos.", "Compatível com Excel e Sheets."]
+      },
+      {
+        "name": "Digitação e transcrição",
+        "price": 29,
+        "balanceTitle": true,
+        "features": ["Digitação de textos e documentos.", "Transcrição de áudios.", "Revisão básica e formatação."]
+      },
+      {
+        "name": "Conversão e edição de PDF",
+        "price": 15,
+        "balanceTitle": true,
+        "features": ["União e separação de páginas.", "Conversão PDF, Word e imagens.", "Compressão e ajustes de arquivos."]
+      }
+    ],
+    "requestLabel": "Solicitar pelo Instagram"
+  },
+  "process": {
+    "title": "Solicitar é simples",
+    "description": "Do primeiro contato à entrega em três etapas simples.",
+    "steps": [
+      {
+        "title": "Escolha o serviço",
+        "description": "Escolha uma das {serviceCount} opções ou explique o que precisa sob medida.",
+        "linkLabel": "Ver serviços →",
+        "linkPage": "servicos"
+      },
+      {
+        "title": "Converse com a gente",
+        "description": "Fale pelo Instagram Direct para confirmar detalhes, valor e prazo.",
+        "linkLabel": "Ir para contato →",
+        "linkPage": "contato"
+      },
+      {
+        "title": "Receba seu material",
+        "description": "Após a confirmação e envio dos dados, entregamos tudo no prazo combinado."
+      }
+    ],
+    "guaranteeTitle": "Agilidade com compromisso!",
+    "guaranteeDescription": "Prazos de até 24 horas nos serviços elegíveis, confirmados na contratação.",
+    "guaranteeLinkLabel": "Consulte as condições →",
+    "requestLabel": "Solicitar pelo Instagram"
+  },
+  "contact": {
+    "handle": "@faztudonet365",
+    "title": "Vamos resolver isso juntos?",
+    "description": "Envie uma mensagem pelo Instagram e receba sua proposta, sem formulários ou cadastro.",
+    "requestLabel": "Solicitar pelo Instagram",
+    "highlights": [
+      "Seg a sex, 08h às 18h",
+      "Pagamento: Pix",
+      "Instagram Direct",
+      "Atendimento 100% online"
+    ],
+    "note": "Prazos confirmados na contratação. Serviços elegíveis contam com garantia de até 24 horas, conforme condições informadas.",
+    "servicesLinkLabel": "Ver serviços disponíveis →",
+    "processLinkLabel": "Entender como funciona →"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "faztudonet365",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "node --check vite.config.js && node --check playwright.config.js && node --check scripts/render-site.js && node --check src/scripts/main.js && node --check src/scripts/modules/navigation.js && node --check src/scripts/modules/services-carousel.js && node --check src/scripts/modules/image-fallbacks.js",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "vite": "^8.2.2"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  }
+}

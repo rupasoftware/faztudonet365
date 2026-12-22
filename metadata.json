@@ -1,0 +1,6 @@
+{
+  "name": "FazTudoNet365",
+  "description": "Serviços digitais variados, acessíveis e sob demanda para facilitar suas tarefas e resolver necessidades do dia a dia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
