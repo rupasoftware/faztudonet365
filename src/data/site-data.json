@@ -81,14 +81,14 @@
     "customLabel": "Consulte atendimento personalizado →",
     "howItWorksLabel": "Como funciona",
     "swipeLabel": "Deslize para ver",
-    "services":         [
+    "services":                     [
       {
         "name": "Cadastro de produtos",
         "price": 45,
         "features": [
-          "Organiza\u00e7\u00e3o de at\u00e9 10 produtos por pedido.",
-          "Nomes, descri\u00e7\u00f5es, pre\u00e7os e categorias.",
-          "Conte\u00fado pronto para cat\u00e1logo ou loja virtual."
+          "Organizo at\u00e9 10 produtos com nome, descri\u00e7\u00e3o, pre\u00e7o e categoria.",
+          "Deixo as informa\u00e7\u00f5es claras e padronizadas.",
+          "Pronto para usar no seu cat\u00e1logo ou loja virtual."
         ]
       },
       {
@@ -97,36 +97,36 @@
         "popular": true,
         "balanceTitle": true,
         "features": [
-          "Perfil comercial e cat\u00e1logo b\u00e1sico com at\u00e9 10 itens.",
-          "At\u00e9 3 mensagens autom\u00e1ticas e 5 respostas r\u00e1pidas.",
-          "Etiquetas para organizar conversas; 1 revis\u00e3o."
+          "Configuro seu perfil comercial e organizo at\u00e9 10 itens no cat\u00e1logo.",
+          "Inclui at\u00e9 3 mensagens autom\u00e1ticas e 5 respostas r\u00e1pidas.",
+          "Tamb\u00e9m organizo as etiquetas e fa\u00e7o 1 rodada de ajustes."
         ]
       },
       {
         "name": "Planilhas simples",
         "price": 49,
         "features": [
-          "Uma planilha com uma aba e at\u00e9 5 colunas.",
-          "Para controle financeiro, estoque, vendas ou tarefas.",
-          "F\u00f3rmulas b\u00e1sicas; dados fornecidos pelo cliente."
+          "Monto uma planilha com 1 aba e at\u00e9 5 colunas.",
+          "Pode ser para acompanhar dinheiro, estoque, vendas ou tarefas.",
+          "Inclui f\u00f3rmulas b\u00e1sicas. Voc\u00ea envia os dados e as informa\u00e7\u00f5es."
         ]
       },
       {
         "name": "Configura\u00e7\u00e3o de Google Forms",
         "price": 35,
         "features": [
-          "Um formul\u00e1rio com at\u00e9 10 perguntas.",
-          "Para pedidos, cadastros, inscri\u00e7\u00f5es ou pesquisas.",
-          "Organiza\u00e7\u00e3o b\u00e1sica das respostas; 1 revis\u00e3o."
+          "Crio 1 formul\u00e1rio com at\u00e9 10 perguntas.",
+          "Pode ser para pedidos, cadastros, inscri\u00e7\u00f5es ou pesquisas.",
+          "Organizo as respostas e incluo 1 rodada de ajustes."
         ]
       },
       {
         "name": "Cria\u00e7\u00e3o de QR Codes",
         "price": 19,
         "features": [
-          "Um QR Code para WhatsApp, link, contato ou cat\u00e1logo.",
-          "Arquivo digital pronto para compartilhar.",
-          "Link fornecido pelo cliente; 1 ajuste antes da entrega."
+          "Fa\u00e7o 1 QR Code para seu WhatsApp, link, contato ou cat\u00e1logo.",
+          "Voc\u00ea recebe o arquivo digital pronto para compartilhar.",
+          "Envie o link desejado. Posso ajustar o destino 1 vez antes da entrega."
         ]
       },
       {
@@ -134,18 +134,18 @@
         "price": 79,
         "balanceTitle": true,
         "features": [
-          "Uma proposta b\u00e1sica para pequeno neg\u00f3cio ou profissional.",
-          "Entrega em PNG e JPG.",
-          "Uma rodada de ajustes; identidade visual n\u00e3o inclu\u00edda."
+          "Crio 1 proposta de logotipo para seu neg\u00f3cio ou trabalho.",
+          "Voc\u00ea recebe os arquivos em PNG e JPG.",
+          "Inclui 1 rodada de ajustes. Identidade visual completa n\u00e3o est\u00e1 inclu\u00edda."
         ]
       },
       {
         "name": "Artes para divulga\u00e7\u00e3o",
         "price": 49,
         "features": [
-          "Uma arte simples para produto, oferta ou servi\u00e7o.",
-          "Um formato para rede social, definido no pedido.",
-          "Uma rodada de ajustes; texto e imagens fornecidos pelo cliente."
+          "Crio 1 arte simples para divulgar um produto, oferta ou servi\u00e7o.",
+          "Escolhemos 1 formato para a rede social que voc\u00ea indicar.",
+          "Inclui 1 rodada de ajustes. Voc\u00ea envia os textos e as imagens."
         ]
       },
       {
@@ -153,9 +153,9 @@
         "price": 15,
         "balanceTitle": true,
         "features": [
-          "Um arquivo de at\u00e9 20 p\u00e1ginas.",
-          "Convers\u00e3o, jun\u00e7\u00e3o, separa\u00e7\u00e3o ou ajuste b\u00e1sico.",
-          "Uma opera\u00e7\u00e3o por pedido; edi\u00e7\u00e3o extensa cobrada \u00e0 parte."
+          "Atendo 1 arquivo de at\u00e9 20 p\u00e1ginas por pedido.",
+          "Posso converter, juntar, separar ou fazer um ajuste b\u00e1sico.",
+          "O pre\u00e7o cobre 1 opera\u00e7\u00e3o. Edi\u00e7\u00f5es maiores s\u00e3o or\u00e7adas \u00e0 parte."
         ]
       }
     ],
