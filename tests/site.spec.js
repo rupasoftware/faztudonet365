@@ -16,17 +16,56 @@ test('carrega a página inicial e navega entre as telas', async ({ page }) => {
   await page.getByRole('link', { name: 'Como funciona', exact: true }).first().click()
   await expect(page).toHaveURL(/#como-funciona$/)
   await expect(page.getByRole('heading', { name: 'Solicitar é simples' })).toBeVisible()
+  await expect(page.locator('.step-card')).toHaveCount(3)
 
   await page.getByRole('link', { name: 'Contato', exact: true }).first().click()
   await expect(page).toHaveURL(/#contato$/)
   await expect(page.getByRole('heading', { name: 'Vamos resolver isso juntos?' })).toBeVisible()
 })
 
-test('mostra os oito serviços e seus indicadores', async ({ page }) => {
+test('normaliza hash inválido e preserva a página ao usar o skip-link', async ({ page }) => {
+  await page.goto('/#pagina-inexistente')
+  await expect(page).toHaveURL(/#inicio$/)
+  await expect(page.getByRole('heading', { name: 'Precisou de uma solução digital? Conte com a gente!' })).toBeVisible()
+
+  await page.goto('/#servicos')
+  await page.locator('.skip-link').focus()
+  await page.locator('.skip-link').click()
+  await expect(page.getByRole('heading', { name: 'Soluções digitais para o seu dia a dia' })).toBeVisible()
+  await expect(page.locator('#content')).toBeFocused()
+})
+
+test('mostra os quatro serviços principais e abre detalhes com carrossel de benefícios', async ({ page }) => {
   await page.goto('/#servicos')
 
-  await expect(page.locator('#services-carousel .service-card')).toHaveCount(8)
-  await expect(page.locator('#carousel-dots [role="tab"]')).toHaveCount(8)
+  await expect(page.locator('#services-carousel .service-card')).toHaveCount(4)
+  await expect(page.locator('#carousel-dots button')).toHaveCount(4)
+
+  await page.locator('.service-card a[data-nav="planilhas-simples"]').click()
+  await expect(page).toHaveURL(/#planilhas-simples$/)
+  await expect(page.getByRole('heading', { name: 'Configuração de Planilhas Simples' })).toBeVisible()
+  await expect(page.locator('.pill-nav a[data-nav="servicos"]')).toHaveAttribute('aria-current', 'page')
+  await expect(page.locator('#planilhas-simples .detail-price-box__value')).toHaveText('R$ 49,00')
+
+  const counter = page.locator('#planilhas-simples [data-benefit-counter]')
+  await expect(counter).toHaveText('1/5')
+  await page.locator('#planilhas-simples [data-benefit-next]').click()
+  await expect(counter).toHaveText('2/5')
+  await page.locator('#planilhas-simples [data-benefit-prev]').click()
+  await expect(counter).toHaveText('1/5')
+})
+
+test('funciona em viewport mobile com navegação inferior e carrossel de serviços', async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 812 })
+  await page.goto('/#servicos')
+
+  await expect(page.locator('.mobile-bottom-nav')).toBeVisible()
+  await expect(page.locator('.mobile-bottom-nav a[data-nav="servicos"]')).toHaveAttribute('aria-current', 'page')
+
+  const dots = page.locator('#carousel-dots button')
+  await expect(dots).toHaveCount(4)
+  await dots.nth(2).click()
+  await expect(dots.nth(2)).toHaveAttribute('aria-pressed', 'true')
 })
 
 test('carrega as fontes localmente e prioriza a imagem principal', async ({ page }) => {

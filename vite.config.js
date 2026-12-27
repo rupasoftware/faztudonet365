@@ -1,8 +1,22 @@
+import fs from 'node:fs'
+import path from 'node:path'
+import { pathToFileURL } from 'node:url'
 import { defineConfig, loadEnv } from 'vite'
-import siteData from './src/data/site-data.json' with { type: 'json' }
-import { renderSeo, renderSite } from './scripts/render-site.js'
 
-export default defineConfig(({ mode }) => {
+const dataPath = path.resolve(process.cwd(), 'src/data/site-data.json')
+const rendererPath = path.resolve(process.cwd(), 'scripts/render-site.js')
+
+function loadSiteData() {
+  return JSON.parse(fs.readFileSync(dataPath, 'utf8'))
+}
+
+async function loadRenderer(isDev) {
+  const url = pathToFileURL(rendererPath).href
+  return import(isDev ? `${url}?t=${Date.now()}` : url)
+}
+
+export default defineConfig(({ command, mode }) => {
+  const isDev = command === 'serve'
   const env = loadEnv(mode, process.cwd(), '')
   const configuredSiteUrl = env.VITE_SITE_URL || env.APP_URL || ''
   const siteUrl = /^https?:\/\//i.test(configuredSiteUrl)
@@ -10,15 +24,30 @@ export default defineConfig(({ mode }) => {
     : ''
 
   return {
-    base: './',
+    base: '/',
     appType: 'spa',
+    server: {
+      host: '0.0.0.0',
+      port: 3000,
+      allowedHosts: true,
+    },
     plugins: [
       {
         name: 'faztudonet365-render-site-data',
+        configureServer(server) {
+          server.watcher.add([dataPath, rendererPath])
+          const triggerReload = (file) => {
+            if (file === dataPath || file === rendererPath) {
+              server.ws.send({ type: 'full-reload' })
+            }
+          }
+          server.watcher.on('change', triggerReload)
+        },
         transformIndexHtml: {
           order: 'pre',
-          handler(html) {
-            return html.replace('<!-- SITE_CONTENT -->', renderSite(siteData))
+          async handler(html) {
+            const { renderSite } = await loadRenderer(isDev)
+            return html.replace('<!-- SITE_CONTENT -->', renderSite(loadSiteData()))
           },
         },
       },
@@ -26,8 +55,9 @@ export default defineConfig(({ mode }) => {
         name: 'faztudonet365-seo-metadata',
         transformIndexHtml: {
           order: 'post',
-          handler(html) {
-            const seo = renderSeo(siteData, siteUrl)
+          async handler(html) {
+            const { renderSeo } = await loadRenderer(isDev)
+            const seo = renderSeo(loadSiteData(), siteUrl)
             const replacements = {
               __SITE_TITLE__: seo.title,
               __SITE_DESCRIPTION__: seo.description,
