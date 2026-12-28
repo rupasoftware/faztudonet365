@@ -1,0 +1,76 @@
+/* ==========================================================================
+   Tokens — Fontes, cores, espaçamentos, raios e sombras
+   ========================================================================== */
+
+@font-face {
+  font-family: 'Outfit';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url('/fonts/outfit-latin.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('/fonts/plus-jakarta-sans-latin.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Material Symbols Outlined';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('/fonts/material-symbols-subset.ttf') format('truetype');
+}
+
+:root {
+  /* Cores */
+  --color-primary: #0044FF;
+  --color-primary-dark: #0033CC;
+  --color-primary-on-dark: #93B4FF;
+  --color-on-primary: #FFFFFF;
+  --color-surface: #FFFFFF;
+  --color-surface-container-low: #F4F7FF;
+  --color-surface-dark: #031540;
+  --color-on-surface: #031540;
+  --color-on-surface-variant: #425275;
+  --color-outline-variant: #DCE4F7;
+  --color-outline-soft: rgba(220, 228, 247, 0.6);
+  --color-nav-bg: #F5F5F5;
+  --color-nav-border: #E5E5E5;
+
+  /* Espaçamento */
+  --gutter-xs: 4px;
+  --gutter-sm: 8px;
+  --gutter-md: 16px;
+  --gutter-lg: 24px;
+  --gutter-xl: 32px;
+
+  /* Raios de borda */
+  --radius-sm: 4px;
+  --radius-default: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-3xl: 24px;
+  --radius-full: 9999px;
+
+  /* Tipografia */
+  --font-display: 'Outfit', sans-serif;
+  --font-headline: 'Outfit', sans-serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+  --font-label: 'Outfit', sans-serif;
+
+  /* Transições */
+  --transition-duration: 150ms;
+  --transition-ease: ease-out;
+
+  /* Largura máxima do container */
+  --container-max: 1360px;
+
+  /* Sombras */
+  --shadow-sm: 0 1px 2px 0 rgba(3, 21, 64, 0.08);
+  --shadow-fallback: 0 20px 25px -5px rgba(0, 68, 255, 0.16), 0 8px 10px -6px rgba(0, 68, 255, 0.1);
+}
