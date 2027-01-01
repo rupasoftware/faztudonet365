@@ -110,7 +110,7 @@
     "requestLabel": "Solicitar pelo Instagram",
     "customBanner": {
       "title": "Não encontrou o serviço que procura?",
-      "description": "Conte para a gente o que você precisa. Mesmo sem saber exatamente como resolver, entendemos sua necessidade e explicamos como podemos ajudar.",
+      "description": "Conte o que você precisa e explicamos como podemos ajudar.",
       "ctaLabel": "Solicitar serviço",
       "ctaPage": "contato"
     },
@@ -121,50 +121,48 @@
         "pageTitle": "FazTudoNet365 — Cadastro de Produtos",
         "price": 45,
         "priceNote": "Pacote completo • Até 10 produtos no valor inicial",
-        "summary": "Você nos mostra o que vende, e nós organizamos nomes, descrições, preços e categorias em um catálogo fácil de consultar.",
+        "summary": "Envie o que você vende e nós organizamos tudo em um catálogo claro e fácil de consultar.",
         "features": [
-          "Análise e organização de até 10 produtos com base nas informações que você tem.",
-          "Estruturação de categorias e variações, quando necessário.",
-          "Preparação para uso no WhatsApp Business e em outras plataformas compatíveis.",
-          "Conferência das informações cadastradas e apresentação para sua aprovação antes da entrega."
+          "Organização do catálogo inicial de produtos.",
+          "Estruturação de categorias e variações.",
+          "Compatível com WhatsApp Business e plataformas compatíveis.",
+          "Conferência e aprovação antes da entrega."
         ],
         "detail": {
-          "subtitle": "Você não precisa montar um catálogo. Conte sobre o seu negócio e mostre as informações que já tem (lista, fotos ou catálogo antigo). Nós estruturamos tudo para você.",
+          "subtitle": "Envie as informações que já tem (lista, fotos ou catálogo antigo) e nós estruturamos seu catálogo para você.",
           "itemsTitle": "Serviços inclusos por padrão",
           "items": [
             {
               "icon": "inventory",
               "title": "Cadastro de produtos",
-              "description": "Cadastro dos nomes, descrições e demais informações comerciais dos produtos a partir do que você fornecer."
+              "description": "Cadastro completo com base nas informações que você enviar."
             },
             {
               "icon": "layers",
               "title": "Organização de catálogo",
-              "description": "Estruturação dos produtos em categorias para facilitar a consulta dos seus clientes."
+              "description": "Separação por categorias para facilitar a busca dos clientes."
             },
             {
               "icon": "tag",
               "title": "Cadastro de preços",
-              "description": "Inclusão dos preços que você informar. Você confirma os valores antes de finalizar."
+              "description": "Inclusão e conferência dos valores antes de finalizar."
             },
             {
               "icon": "options",
               "title": "Organização de variações",
-              "description": "Cadastro de tamanhos, cores e outras opções, quando essas informações estiverem disponíveis."
+              "description": "Cadastro de opções e variações disponíveis."
             },
             {
               "icon": "refresh",
               "title": "Atualização de produtos",
-              "description": "Atualização de informações em produtos já cadastrados, dentro do escopo combinado."
+              "description": "Ajustes em produtos já cadastrados, dentro do escopo."
             }
           ],
           "included": [
-            "Cadastro de até 10 produtos dentro do limite contratado.",
-            "Organização das informações que você fornecer.",
-            "Padronização básica dos nomes e das descrições.",
-            "Separação por categorias, quando fizer sentido.",
-            "Inclusão de preços e variações, quando necessário.",
-            "Conferência das informações cadastradas com você antes de finalizar."
+            "Cadastro e padronização do catálogo inicial.",
+            "Separação por categorias, preços e variações.",
+            "Organização das informações enviadas por você.",
+            "Conferência final para sua aprovação."
           ],
           "platformsTitle": "Plataformas",
           "platforms": [
@@ -172,52 +170,49 @@
             "Catálogo digital",
             "Outras compatíveis"
           ],
-          "platformsNote": "O cadastro depende dos recursos disponíveis na plataforma e dos acessos ou das permissões que você fornecer. Outras ferramentas serão avaliadas antes da contratação.",
+          "platformsNote": "Depende dos recursos da plataforma e dos acessos fornecidos.",
           "benefits": [
             {
               "icon": "layers",
               "title": "Organização",
-              "description": "Deixe seus produtos organizados em um só lugar."
+              "description": "Seus produtos organizados em um só lugar."
             },
             {
               "icon": "touch",
               "title": "Praticidade",
-              "description": "Facilite a consulta de produtos para seus clientes."
+              "description": "Consulta rápida para seus clientes."
             },
             {
               "icon": "check-square",
               "title": "Padronização",
-              "description": "Mantenha um padrão na apresentação do catálogo."
+              "description": "Apresentação uniforme do catálogo."
             },
             {
               "icon": "speed",
               "title": "Agilidade",
-              "description": "Torne as atualizações mais simples."
+              "description": "Atualizações mais simples no dia a dia."
             },
             {
               "icon": "layout",
               "title": "Clareza",
-              "description": "Ajude seus clientes a encontrar o que procuram."
+              "description": "Clientes encontram o que procuram."
             }
           ],
           "steps": [
-            "Conte sobre o seu negócio e quais produtos você quer cadastrar.",
-            "Mostre as informações que já tem — lista, fotos ou catálogo existente.",
-            "Estruturamos nomes, descrições, preços e categorias para você.",
-            "Pedimos sua confirmação sobre preços, características e variações.",
-            "Você confere e aprova o catálogo antes de finalizar.",
-            "Entregamos o material pronto com orientações básicas de uso."
+            "Conte sobre seu negócio e os produtos.",
+            "Envie listas, fotos ou catálogo atual.",
+            "Organizamos e estruturamos o catálogo.",
+            "Confirmamos preços e variações com você.",
+            "Você aprova e recebe o catálogo."
           ],
           "deadline": "Até 24 horas",
-          "deadlineNote": "O prazo começa após a confirmação do pagamento e o recebimento de todas as informações necessárias.",
+          "deadlineNote": "Após pagamento e envio das informações.",
           "conditions": [
-            "As informações comerciais (preços, descrições e características dos produtos) são de sua responsabilidade e devem ser confirmadas por você.",
-            "Antes de começar, vamos combinar quais plataformas e recursos serão utilizados.",
-            "O serviço não inclui criação de identidade visual, fotografia profissional ou produção extensa de textos comerciais.",
-            "Integrações externas e desenvolvimento de sistemas não fazem parte deste pacote.",
-            "O pagamento deve ser confirmado antes do início do serviço.",
-            "Produtos extras, alterações adicionais ou pedidos fora do escopo poderão precisar de uma avaliação e de um orçamento à parte.",
-            "O pacote inicial inclui até 10 produtos. A inclusão de produtos extras ou de novas alterações será avaliada e poderá ter um custo adicional."
+            "Preços e informações dos produtos são de sua responsabilidade.",
+            "Plataformas e recursos são combinados antes do início.",
+            "Não inclui identidade visual, fotografia ou integrações externas.",
+            "Pagamento confirmado antes do início do serviço.",
+            "Inclui pacote inicial; itens extras são orçados à parte."
           ]
         }
       },
@@ -229,118 +224,110 @@
         "priceNote": "Pacote completo • Catálogo inicial de até 10 itens",
         "popular": true,
         "balanceTitle": true,
-        "summary": "Você nos conta como funciona seu atendimento, e nós estruturamos o WhatsApp Business com perfil, mensagens automáticas e catálogo inicial.",
+        "summary": "Estruturamos seu WhatsApp Business com perfil comercial, mensagens automáticas e catálogo inicial.",
         "features": [
-          "Estruturação do perfil comercial com as informações do seu negócio.",
-          "Preparação de mensagens de saudação, ausência e respostas rápidas, com sugestão para sua aprovação.",
-          "Organização de um catálogo inicial de até 10 itens, etiquetas e link de contato.",
-          "Configuração dos recursos do pacote contratado, com apresentação para sua aprovação."
+          "Perfil comercial completo com os dados do negócio.",
+          "Mensagens de saudação, ausência e respostas rápidas.",
+          "Catálogo inicial, etiquetas e link de contato.",
+          "Configuração completa com sua aprovação."
         ],
         "detail": {
-          "subtitle": "Vamos entender seu negócio e sua rotina de atendimento para configurar o WhatsApp Business de forma que ajude você a se apresentar e responder clientes com mais facilidade.",
+          "subtitle": "Entendemos seu negócio e configuramos o WhatsApp Business para você se apresentar e atender com mais agilidade.",
           "itemsTitle": "Serviços inclusos por padrão",
           "items": [
             {
               "icon": "store",
               "title": "Perfil comercial",
-              "description": "Estruturação do nome, da descrição, da categoria, do endereço e do horário de atendimento com as informações que você nos fornecer."
+              "description": "Estruturação do perfil comercial com os dados do seu negócio."
             },
             {
               "icon": "message",
               "title": "Mensagem de saudação",
-              "description": "Preparação de uma mensagem automática para receber novos contatos, com sugestão para sua aprovação."
+              "description": "Mensagem automática de boas-vindas para novos contatos."
             },
             {
               "icon": "clock",
               "title": "Mensagem de ausência",
-              "description": "Preparação de uma mensagem para informar quando você não estiver disponível."
+              "description": "Aviso automático para quando você estiver indisponível."
             },
             {
               "icon": "zap",
               "title": "Respostas rápidas",
-              "description": "Criação de atalhos para facilitar o envio de respostas frequentes."
+              "description": "Atalhos configurados para agilizar respostas frequentes."
             },
             {
               "icon": "inventory",
               "title": "Catálogo de produtos",
-              "description": "Cadastro e organização de até 10 produtos ou serviços no catálogo inicial."
+              "description": "Cadastro inicial de produtos ou serviços."
             },
             {
               "icon": "tag",
               "title": "Etiquetas",
-              "description": "Organização das conversas por etiquetas."
+              "description": "Organização das conversas por categorias."
             },
             {
               "icon": "link",
               "title": "Link de contato",
-              "description": "Criação do link direto para iniciar uma conversa com seu negócio."
+              "description": "Link direto para iniciar conversas com seu negócio."
             },
             {
               "icon": "speed",
               "title": "Organização do atendimento",
-              "description": "Ajustes básicos nos recursos disponíveis para deixar o atendimento mais organizado."
+              "description": "Ajustes básicos para deixar o atendimento organizado."
             }
           ],
           "included": [
-            "Configuração dos recursos descritos nesta página.",
-            "Preenchimento das informações comerciais que você fornecer.",
-            "Organização básica do perfil comercial.",
-            "Configuração das mensagens e respostas rápidas combinadas com você.",
-            "Orientações para você utilizar os recursos configurados.",
-            "Apresentação das configurações para sua aprovação antes de finalizar.",
-            "Conferência das configurações realizadas."
+            "Perfil comercial e informações do negócio.",
+            "Mensagens automáticas e respostas rápidas.",
+            "Catálogo inicial, etiquetas e link de contato.",
+            "Orientações de uso e aprovação antes de finalizar."
           ],
           "platformsTitle": "Plataforma",
           "platforms": [
             "WhatsApp Business"
           ],
+          "platformsNote": "",
           "benefits": [
             {
               "icon": "shield",
               "title": "Profissionalismo",
-              "description": "Apresente seu negócio de forma clara e organizada."
+              "description": "Apresente seu negócio com clareza."
             },
             {
               "icon": "speed",
               "title": "Agilidade",
-              "description": "Responda com mais facilidade às dúvidas frequentes."
+              "description": "Responda dúvidas frequentes com rapidez."
             },
             {
               "icon": "layers",
               "title": "Organização",
-              "description": "Organize conversas e contatos por assunto."
+              "description": "Separe conversas e contatos por assunto."
             },
             {
               "icon": "touch",
               "title": "Praticidade",
-              "description": "Facilite o acesso dos clientes aos seus produtos e informações."
+              "description": "Facilite o acesso aos seus produtos."
             },
             {
               "icon": "message",
               "title": "Comunicação",
-              "description": "Torne a comunicação com seus clientes mais simples."
+              "description": "Atendimento mais simples e direto."
             }
           ],
           "steps": [
-            "Conte sobre o seu negócio e como é a rotina de atendimento.",
-            "Ajudamos a estruturar a descrição comercial e as informações do perfil.",
-            "Desenvolvemos sugestões de mensagens de saudação, ausência e respostas rápidas.",
-            "Recomendamos etiquetas e recursos úteis para o seu caso.",
-            "Configuramos os recursos do pacote contratado.",
-            "Você aprova as informações e as mensagens antes de finalizar."
+            "Conte sobre seu negócio e atendimento.",
+            "Estruturamos os dados do perfil comercial.",
+            "Criamos sugestões de mensagens e atalhos.",
+            "Configuramos etiquetas, catálogo e recursos.",
+            "Você aprova tudo antes da entrega final."
           ],
           "deadline": "Até 24 horas",
-          "deadlineNote": "O prazo começa após a confirmação do pagamento e o recebimento de todas as informações necessárias.",
+          "deadlineNote": "Após pagamento e envio das informações.",
           "conditions": [
-            "O serviço é realizado no aplicativo oficial WhatsApp Business.",
-            "Você precisa ter uma conta ou um número disponível para a configuração.",
-            "As informações comerciais usadas na configuração são de sua responsabilidade e devem ser conferidas por você.",
-            "Não estão incluídos bots, integrações externas ou automações avançadas.",
-            "Não estão incluídos disparos em massa ou campanhas publicitárias.",
-            "Os recursos disponíveis podem variar conforme a versão do aplicativo e as regras da plataforma.",
-            "O pagamento deve ser confirmado antes do início do serviço.",
-            "Produtos extras, alterações adicionais ou pedidos fora do escopo poderão precisar de uma avaliação e de um orçamento à parte.",
-            "A configuração será realizada com sua participação e usando as permissões disponíveis na plataforma. Não solicitamos sua senha."
+            "Feito no app oficial WhatsApp Business com sua conta ou número.",
+            "Não inclui bots, disparos em massa ou automações avançadas.",
+            "Informações comerciais são de sua responsabilidade.",
+            "Pagamento confirmado antes do início; nunca pedimos sua senha."
           ]
         }
       },
@@ -350,26 +337,26 @@
         "pageTitle": "FazTudoNet365 — Configuração de Planilhas Simples",
         "price": 49,
         "priceNote": "Por planilha • Varia conforme o modelo",
-        "summary": "Diga o que você quer controlar ou organizar, e nós indicamos o modelo de planilha certo. Você não precisa saber qual escolher.",
+        "summary": "Diga o que você quer controlar e nós indicamos e preparamos o modelo de planilha ideal.",
         "features": [
-          "Modelos para controle financeiro, estoque, clientes, vendas e pedidos.",
-          "Fórmulas, filtros básicos e apresentação organizada.",
-          "Opções compatíveis com Microsoft Excel e Google Sheets, conforme o modelo.",
-          "Orientações de uso e entrega em até 24 horas, quando confirmada na contratação."
+          "Modelos para financeiro, estoque, clientes, vendas e pedidos.",
+          "Fórmulas, filtros básicos e visual organizado.",
+          "Compatível com Microsoft Excel e Google Sheets.",
+          "Orientações de uso e entrega em até 24h."
         ],
         "detail": {
-          "subtitle": "Não é preciso conhecer modelos de planilha. Conte o que você deseja controlar ou organizar e nós identificamos o modelo adequado, explicamos para que serve e preparamos a planilha para você.",
+          "subtitle": "Conte o que você quer controlar e nós indicamos o modelo certo, explicamos como funciona e entregamos o arquivo da planilha.",
           "itemsTitle": "Modelos disponíveis",
           "items": [
             {
               "icon": "wallet",
               "title": "Controle financeiro",
-              "description": "Organize receitas, despesas e movimentações do caixa."
+              "description": "Organize receitas, despesas e caixa."
             },
             {
               "icon": "inventory",
               "title": "Controle de estoque",
-              "description": "Acompanhe produtos, quantidades e movimentações do estoque."
+              "description": "Acompanhe produtos e quantidades."
             },
             {
               "icon": "users",
@@ -384,65 +371,61 @@
             {
               "icon": "truck",
               "title": "Acompanhamento de pedidos",
-              "description": "Acompanhe pedidos, pagamentos e etapas de atendimento."
+              "description": "Acompanhe pedidos, pagamentos e entregas."
             }
           ],
           "included": [
-            "Modelo pronto, escolhido entre as opções disponíveis com base na sua necessidade.",
-            "Fórmulas e filtros básicos previstos no modelo.",
-            "Formatação visual organizada.",
-            "Orientações básicas para utilizar a planilha.",
-            "Arquivo preparado para entrega."
+            "Modelo padrão adequado à sua necessidade.",
+            "Fórmulas, filtros básicos e visual organizado.",
+            "Orientações simples de uso e arquivo da planilha."
           ],
           "platformsTitle": "Plataformas",
           "platforms": [
             "Microsoft Excel",
             "Google Sheets"
           ],
-          "platformsNote": "A plataforma disponível depende do modelo escolhido e da compatibilidade dos recursos.",
+          "platformsNote": "Compatibilidade conforme o modelo escolhido.",
           "benefits": [
             {
               "icon": "layers",
               "title": "Organização",
-              "description": "Reúna informações importantes em um só lugar."
+              "description": "Informações reunidas em um só lugar."
             },
             {
               "icon": "touch",
               "title": "Praticidade",
-              "description": "Facilite o preenchimento e a consulta dos dados."
+              "description": "Preenchimento e consulta mais fáceis."
             },
             {
               "icon": "check-square",
               "title": "Controle",
-              "description": "Acompanhe atividades e movimentações com mais clareza."
+              "description": "Acompanhe movimentações com clareza."
             },
             {
               "icon": "speed",
               "title": "Agilidade",
-              "description": "Simplifique tarefas que fazem parte da sua rotina."
+              "description": "Simplifique tarefas da rotina."
             },
             {
               "icon": "chart",
               "title": "Clareza",
-              "description": "Entenda melhor as informações organizadas na planilha."
+              "description": "Visualize melhor seus dados."
             }
           ],
           "steps": [
-            "Conte o que você deseja controlar ou organizar no seu negócio.",
-            "Não é preciso saber qual modelo de planilha precisa — nós identificamos o modelo adequado para você.",
-            "Explicamos a finalidade e os recursos do modelo escolhido.",
-            "Fazemos os ajustes básicos previstos no pacote.",
-            "Você confere e aprova o resultado antes de finalizar.",
-            "Entregamos a planilha com orientações de utilização."
+            "Conte o que deseja controlar no negócio.",
+            "Indicamos o modelo de planilha ideal.",
+            "Explicamos os recursos do modelo.",
+            "Fazemos os ajustes básicos do pacote.",
+            "Você aprova e recebe com orientações."
           ],
           "deadline": "Até 24 horas",
-          "deadlineNote": "O prazo é confirmado com você na contratação e começa após o pagamento e o recebimento das informações necessárias.",
+          "deadlineNote": "Após pagamento e envio das informações.",
           "conditions": [
-            "O valor inicial corresponde a um modelo disponível, sem personalizações ou alterações adicionais.",
-            "O pagamento deve ser realizado antes da disponibilização dos arquivos.",
-            "Você é responsável pela exatidão e pela atualização das informações inseridas na planilha.",
-            "Alguns recursos podem variar conforme a plataforma e a versão do programa utilizado.",
-            "Se você precisar de uma planilha personalizada, podemos entender sua necessidade e enviar uma proposta separada."
+            "Valor inicial referente a modelo padrão, sem personalizações extras.",
+            "Pagamento confirmado antes da entrega dos arquivos.",
+            "Você é responsável pelos dados inseridos na planilha.",
+            "Planilhas personalizadas são orçadas separadamente."
           ]
         }
       },
@@ -452,26 +435,26 @@
         "pageTitle": "FazTudoNet365 — Configuração do Google Forms",
         "price": 35,
         "priceNote": "Por formulário • Até 10 perguntas no valor inicial",
-        "summary": "Conte para a gente para que serve o formulário, e nós estruturamos as perguntas, organizamos os campos e entregamos o link pronto para compartilhar.",
+        "summary": "Conte a finalidade do formulário e nós estruturamos as perguntas e entregamos o link do formulário.",
         "features": [
-          "Um formulário com até 10 perguntas para contato, cadastro, pesquisa ou pedidos.",
-          "Organização das perguntas, dos tipos de resposta e dos campos obrigatórios.",
-          "Mensagem de confirmação e link pronto para compartilhar.",
-          "Configuração e entrega em até 24 horas, quando confirmada na contratação."
+          "Formulário completo para contato, pesquisa ou pedidos.",
+          "Tipos de resposta e campos obrigatórios organizados.",
+          "Mensagem de confirmação e link para compartilhar.",
+          "Entrega em até 24 horas após confirmação."
         ],
         "detail": {
-          "subtitle": "Começamos entendendo a finalidade do seu formulário. Ajudamos a identificar quais informações você precisa receber e estruturamos perguntas simples a partir daí — você não precisa preparar o formulário pronto.",
+          "subtitle": "Conte a finalidade do formulário e nós estruturamos as perguntas de forma simples — você não precisa trazê-lo pronto.",
           "itemsTitle": "Serviços disponíveis",
           "items": [
             {
               "icon": "mail",
               "title": "Formulários de contato",
-              "description": "Receba mensagens e informações de pessoas interessadas."
+              "description": "Receba mensagens e dúvidas de interessados."
             },
             {
               "icon": "user-plus",
               "title": "Formulários de cadastro",
-              "description": "Organize o cadastro de clientes, participantes ou interessados."
+              "description": "Organize dados de clientes e participantes."
             },
             {
               "icon": "chart",
@@ -486,23 +469,20 @@
             {
               "icon": "cart",
               "title": "Formulários de pedidos",
-              "description": "Organize pedidos e as informações necessárias para atendê-los."
+              "description": "Organize pedidos e informações de atendimento."
             }
           ],
           "included": [
-            "Configuração de um formulário no Google Forms.",
-            "Organização de até 10 perguntas no pacote inicial.",
-            "Escolha dos tipos de resposta adequados às perguntas.",
-            "Organização visual básica do formulário.",
-            "Configuração de campos obrigatórios, quando necessário.",
-            "Configuração de mensagem de confirmação.",
-            "Entrega do link para compartilhar o formulário.",
-            "Apresentação do conteúdo para sua aprovação antes de finalizar."
+            "Um formulário estruturado no Google Forms.",
+            "Tipos de resposta e campos obrigatórios adequados.",
+            "Visual organizado e mensagem de confirmação.",
+            "Entrega do link do formulário após sua aprovação."
           ],
           "platformsTitle": "Plataforma",
           "platforms": [
             "Google Forms"
           ],
+          "platformsNote": "",
           "benefits": [
             {
               "icon": "touch",
@@ -522,31 +502,28 @@
             {
               "icon": "link",
               "title": "Acessibilidade",
-              "description": "Permita que as pessoas respondam pela internet."
+              "description": "Permita respostas pela internet."
             },
             {
               "icon": "list-checks",
               "title": "Consulta",
-              "description": "Consulte as respostas recebidas com mais facilidade."
+              "description": "Consulte as respostas com facilidade."
             }
           ],
           "steps": [
-            "Conte para a gente a finalidade do formulário.",
-            "Ajudamos a identificar quais informações precisam ser recebidas.",
-            "Estruturamos perguntas simples a partir da sua necessidade.",
-            "Organizamos campos, tipos de resposta e obrigatoriedade.",
-            "Apresentamos o conteúdo para sua aprovação.",
-            "Configuramos e entregamos o formulário."
+            "Conte a finalidade do formulário.",
+            "Definimos as informações necessárias.",
+            "Estruturamos perguntas simples.",
+            "Organizamos campos e tipos de resposta.",
+            "Você aprova e entregamos o link do formulário."
           ],
           "deadline": "Até 24 horas",
-          "deadlineNote": "O prazo começa após a confirmação do pagamento e o recebimento de todas as informações necessárias.",
+          "deadlineNote": "Após pagamento e envio das informações.",
           "conditions": [
-            "O serviço utiliza o Google Forms como plataforma padrão.",
-            "O pacote inicial contempla um formulário simples com até 10 perguntas.",
-            "Você confirma as perguntas e conteúdos; nós estruturamos a apresentação.",
-            "Não estão incluídos sistemas personalizados ou integrações externas.",
-            "O pagamento deve ser confirmado antes do início do serviço.",
-            "Você é responsável pelo conteúdo, pela finalidade do formulário e pelos dados pessoais que decidir coletar."
+            "Plataforma padrão: Google Forms (estrutura inicial).",
+            "Você confirma as perguntas e é responsável pelos dados coletados.",
+            "Não inclui sistemas personalizados ou integrações externas.",
+            "Pagamento confirmado antes do início do serviço."
           ]
         }
       }
