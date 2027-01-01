@@ -434,7 +434,7 @@
         "name": "Configuração do Google Forms",
         "pageTitle": "FazTudoNet365 — Configuração do Google Forms",
         "price": 35,
-        "priceNote": "Por formulário • Até 10 perguntas no valor inicial",
+        "priceNote": "Pacote completo • Estrutura inicial",
         "summary": "Conte a finalidade do formulário e nós estruturamos as perguntas e entregamos o link do formulário.",
         "features": [
           "Formulário completo para contato, pesquisa ou pedidos.",
@@ -448,27 +448,27 @@
           "items": [
             {
               "icon": "mail",
-              "title": "Formulários de contato",
+              "title": "Contato",
               "description": "Receba mensagens e dúvidas de interessados."
             },
             {
               "icon": "user-plus",
-              "title": "Formulários de cadastro",
+              "title": "Cadastro",
               "description": "Organize dados de clientes e participantes."
             },
             {
               "icon": "chart",
-              "title": "Formulários de pesquisa",
+              "title": "Pesquisa",
               "description": "Colete opiniões, avaliações e respostas."
             },
             {
               "icon": "clipboard",
-              "title": "Formulários de inscrição",
+              "title": "Inscrição",
               "description": "Receba inscrições e solicitações."
             },
             {
               "icon": "cart",
-              "title": "Formulários de pedidos",
+              "title": "Pedidos",
               "description": "Organize pedidos e informações de atendimento."
             }
           ],
